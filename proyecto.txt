@@ -1,0 +1,23 @@
+Proyecto: "El Ajedrez Nivel Medio"
+Continuación de "Iniciación al Ajedrez"
+
+Estructura del Proyecto
+LIBRO: EL AJEDREZ NIVEL MEDIO
+Subtitle: De jugador principiante a competidor consciente
+
+PARTE I: EL PENSAMIENTO ESTRATÉGICO PROFUNDO
+TEMA 1: El Pensamiento Profiláctico .
+1.1 Introducción al Concepto
+1.2. ¿Qué quiere hacer mi oponente? (La técnica de Nimzowitsch)
+1.3. Prevención de Amenazas Antes de que Ocurran
+1.3. El Concepto de "Sobreprotección"
+
+
+TEMA 2: La Estrategia de los Pares de Alfiles
+    • 2.1. Alfiles buenos vs. alfiles malos
+    • 2.2. El alfil desatado en posiciones abiertas
+    • 2.3. Estrategias para potenciar los alfiles
+    • 2.4. Cuando cambiar un alfil por un caballo
+    • 2.5. El par de alfiles como arma estratégica
+TEMA 3: El Juego con Peones Aislados
+    • 3....
